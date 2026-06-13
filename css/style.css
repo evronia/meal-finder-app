@@ -1,0 +1,106 @@
+.nav-pills .nav-link.active,
+.nav-pills .nav-link {
+    color: gray;
+    background-color: transparent;
+    font-size: 15px;
+}
+
+.nav-pills .nav-link.active {
+    color: #f54900;
+    position: relative;
+}
+
+.nav-pills .nav-link.active::after {
+    content: "";
+    position: absolute;
+    background-color: #f54900;
+    width: 115px;
+    height: 1px;
+    top: 100%;
+    left: 5px;
+
+}
+
+.text-gray-700 {
+    color: var(--color-gray-700);
+    font-size: .75rem;
+    font-weight: 500;
+}
+
+.color-circle {
+    background-color: oklch(70.5% .213 47.604);
+
+}
+
+.text-Orang {
+    color: oklch(70.5% .213 47.604);
+}
+
+.bg-orang-light {
+    background-color: #f54a0054;
+
+}
+
+.bg-pink-light {
+    background-color: oklch(94.8% .028 342.258);
+}
+
+.bg-amber-600 {
+    background-color: oklch(66.6% .179 58.318);
+}
+
+.text-pink {
+    color: oklch(59.2% .249 .584);
+}
+
+.bg-color{
+    background-color: #FFF9EC;
+}
+
+.bg-red-50 {
+    background-color: oklch(97.1% .013 17.38);
+}
+
+.tab-content {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.red-600 {
+    color: oklch(57.7% .245 27.325);
+
+}
+
+.p-red {
+    color: oklch(57.7% .245 27.325);
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+
+.bg-linear {
+    background: linear-gradient(to right, #f97316, #ef4444);
+
+}
+
+.try-btn {
+    background: linear-gradient(to right, #f97316, #ef4444);
+    width: 40%;
+    transition: all 0.3s;
+
+}
+
+.try-btn:hover {
+    background: linear-gradient(to right, #ea580c, #dc2626);
+    transform: scale(1.05);
+}
+
+.nav-item img {
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid #f97316;
+}
+ .nav-item:hover a{
+    color: #ea580c;
+} 
+

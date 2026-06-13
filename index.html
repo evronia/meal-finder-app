@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="bg-color">
+    <nav class="navbar shadow-sm py-0 navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid container-md">
+            <a class="navbar-brand" href="#">
+                <div class="d-flex justify-content-start align-items-center ">
+                    <div> <span class="bg-linear rounded-circle t py-3 px-2 text-white"><i
+                                class="fa-utensils fa-solid fs-3"></i> </span></div>
+                    <div class="ms-3 mt-2">
+                        <h1 class="fs-4 fw-bold mb-0">What's For Dinner </h1>
+                        <p class="fs-6 text-muted">Your daily meal inspiration</p>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto d-flex justify-content-center align-items-lg-center mt-3 ">
+                    <li class="nav-item mb-3">
+                        <a class="nav-link  d-inline" aria-current="page" href="#">
+                            <i class=" me-3 fa-bookmark fa-solid fs-4 "></i>
+                            <span class="d-lg-none  fs-5 fw-medium ">Saved Recipes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-3">
+                        <a class="nav-link  d-inline" href="#">
+                            <i class=" me-3 fa-clock-rotate-left fa-solid  fs-4  "></i>
+                            <span class="d-lg-none  fs-5 fw-medium">Recent</span>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-3">
+                        <a class="nav-link  d-inline" href="#">
+                            <i class=" me-3 fa-solid fa-gear fs-4 "></i>
+                            <span class="d-lg-none  fs-5 fw-medium">Settings</span>
+                        </a>
+
+
+                    </li>
+                    <li class="nav-item mb-3">
+                        <a class="nav-link  d-inline" href="#">
+                            <img src="./images/avatar-4.jpg" class="rounded-circle me-3" alt="">
+                            <span class="d-lg-none  fs-5 fw-medium">Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="py-5">
+        <div class="container ">
+            <div class="row bg-white  rounded-5 ">
+                <div class="col-xl-5 ps-0">
+                    <div class="h-100">
+                        <div class="images-wrapper h-100 position-relative ">
+                            <div style="left: 20px;top:20px ;"
+                                class="py-2 px-3 rounded-pill position-absolute bg-white "><i
+                                    class="fa-solid fa-star text-warning"></i> <span id="rate">4.9</span> <small id="reviews" class="text-muted"> (478
+                                    reviews)</small> </div>
+                            <img id="mealImg" src="./images/meal-1.avif"
+                                class="w-100 h-100 object-fit-cover  rounded-start-5" alt="meal-1">
+                            <div class="position-absolute bg-white row rounded-5"
+                                style="bottom: 20px; left: 20px ;right: 20px; ">
+                                <div class="col-4">
+                                    <div class="text-center py-2">
+                                        <i class="fa-solid fa-clock text-Orang"></i>
+                                        <p class="text-muted mb-0 "> Prep Time</p>
+                                        <p class="fw-bold mb-0 " id="prepTime"> 30 min</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="text-center py-2">
+                                        <i class="fa-solid fa-fire-burner text-danger "></i>
+                                        <p class="text-muted mb-0"> Cook Time</p>
+                                        <p id="cookTime" class="fw-bold mb-0 "> 90 min</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="text-center   py-2">
+                                        <i class="fa-solid fa-users  text-primary"></i>
+                                        <p class="text-muted mb-0">Servings</p>
+                                        <p id="servings" class="fw-bold  mb-0 "> 4 people</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-xl-7">
+                    <div class="py-4 right-content ">
+                        <div class="subTitle d-flex justify-content-between ">
+                            <div class="title ">
+                                <div class="badge my-3 ">
+                                    <span id="difficulity"
+                                        class="bg-success bg-opacity-25 text-success rounded-pill py-1 px-3 ">Intermediate</span>
+                                    <span id="nationality"
+                                        class="bg-primary bg-opacity-25 text-primary rounded-pill py-1 px-3 ">italian</span>
+                                </div>
+                                <h2 class="my-1 fs-4 fw-bold">Lasagna Bolognese</h2>
+                                <p id="mealDesc" class="text-muted ">Layered Italian pasta with rich meat sauce and béchamel</p>
+                            </div>
+                            <div class="btns mx-3 mt-2">
+                                <button class="border-0 rounded-3 p-2 me-2 bg-color"> <i
+                                        class="text-Orang fa-book-bookmark  fa-solid"></i></button>
+                                <button class="border-0 rounded-3 p-2 bg-color"> <i
+                                        class="text-Orang fa-share-nodes fa-solid"></i></button>
+                            </div>
+                        </div>
+                        <div id="extended" class="extended">
+                            <div class="bg-red-50  my-3  my-3 p-3 rounded-4 border-danger  border-start border-5 ">
+                                <div>
+                                    <span><i class="fa-triangle-exclamation red-600  fa-solid"></i></span>
+                                    <p class="text-danger fw-bold d-inline">Extended Preparation Time
+                                    </p>
+                                    <p class="p-red">This recipe requires more than 45 minutes to prepare. Plan
+                                        accordingly!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <ul class="nav nav-pills mb-3 border-bottom pb-3 " id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                        aria-selected="true"><i class="fa-list-check fa-solid "></i>
+                                        Ingredients</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-profile" type="button" role="tab"
+                                        aria-controls="pills-profile" aria-selected="false"><i
+                                            class="fa-book-open fa-solid "></i> Instructions</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link " id="pills-contact-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-contact" type="button" role="tab"
+                                        aria-controls="pills-contact" aria-selected="false"><i
+                                            class="fa-chart-pie fa-solid "></i>Nutrition</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-chef-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-chef" type="button" role="tab" aria-controls="pills-chef"
+                                        aria-selected="false"><i class="fa-lightbulb fa-solid "></i>Chef’s Tips</button>
+                                </li>
+
+                            </ul>
+                            <div class="tab-content me-4" id="pills-tabContent">
+                                <div class="tab-pane fade show active" id="pills-home" role="tabpanel"
+                                    aria-labelledby="pills-home-tab" tabindex="0">
+                                    <div class=" rounded-4 bg-color " id="ingredients">
+                                        <ul class=" ps-3 py-3 ">
+                                            <li class="list-unstyled py-2 ">
+                                                <span
+                                                    class="color-circle rounded-circle me-2    py-1 px-2 text-white">1</span>
+                                                <span>
+                                                    12 lasagna sheets</span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">2</span>
+                                                <span>500g ground beef</span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">3</span>
+                                                <span>400g canned tomatoes </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">4</span>
+                                                <span>1 onion, diced </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">5</span>
+                                                <span> 2 carrots, diced
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">6</span>
+                                                <span> 500ml béchamel sauce
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">7</span>
+                                                <span>200g mozzarella, grated
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">8</span>
+                                                <span> 100g parmesan cheese
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled py-2">
+                                                <span
+                                                    class="color-circle rounded-circle me-2  py-1 px-2  text-white">9</span>
+                                                <span> Fresh basil
+                                                </span>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+
+
+
+                                </div>
+
+
+
+                                <div class="tab-pane fade" id="pills-profile" role="tabpanel"
+                                    aria-labelledby="pills-profile-tab" tabindex="0">
+
+                                    <div id="instructions" class=" rounded-4  ">
+                                        <ul class=" ps-3 py-3 ">
+                                            <li class="list-unstyled pb-4 ">
+                                                <span
+                                                    class="color-circle rounded-4 me-2 fs-5   py-2 px-3 text-white">1</span>
+                                                <span class="text-muted fs-6 fw-medium">
+                                                    Cook ground beef with onion and carrots until browned. Add tomatoes
+                                                    and simmer for 30 minutes.
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled pb-4">
+                                                <span
+                                                    class="color-circle me-2 rounded-4  fs-5   py-2 px-3  text-white">2</span>
+                                                <span class="text-muted fs-6 fw-medium">Cook lasagna sheets according to
+                                                    package directions. Drain and set aside.
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled pb-4">
+                                                <span
+                                                    class="color-circle fs-5   py-2 px-3 me-2 rounded-4   text-white">3</span>
+                                                <span class="text-muted fs-6 fw-medium"> Preheat oven to 180°C (350°F).
+
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled pb-4">
+                                                <span
+                                                    class="color-circle fs-5   py-2 px-3 me-2 rounded-4   text-white">4</span>
+                                                <span class="text-muted fs-6 fw-medium">In a baking dish, layer: meat
+                                                    sauce, lasagna sheets, béchamel sauce. Repeat 3-4 times.
+
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled pb-4">
+                                                <span
+                                                    class="color-circle fs-5   py-2 px-3 me-2 rounded-4   text-white">5</span>
+                                                <span class="text-muted fs-6 fw-medium"> Top final layer with béchamel,
+                                                    mozzarella, and parmesan cheese.
+
+
+                                                </span>
+                                            </li>
+                                            <li class="list-unstyled ">
+                                                <span
+                                                    class="color-circle fs-5   py-2 px-3 me-2 rounded-4   text-white">6</span>
+                                                <span class="text-muted fs-6 fw-medium">Bake for 45 minutes until golden
+                                                    and bubbly. Let rest 10 minutes before serving.
+                                                </span>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="tab-pane fade" id="pills-contact" role="tabpanel"
+                                    aria-labelledby="pills-contact-tab" tabindex="0">
+                                    <div id="nutrition">
+
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  my-3 p-3 rounded-4">
+                                            <div>
+                                                <span class="rounded-3 me-2   bg-orang-light py-2 px-1 "><i
+                                                        class="fa-fire  text-Orang fa-solid"></i></span>
+                                                <span class="text-gray-700">Calories</span>
+                                            </div>
+                                            <span class="fw-medium"> 680 Kcal</span>
+                                        </div>
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  p-3 rounded-4">
+                                            <div>
+                                                <span class="bg-primary bg-opacity-25 rounded-3 me-2    py-2 px-1 "><i
+                                                        class="fa-dumbbell text-primary fa-solid"></i></span>
+                                                <span class="text-gray-700">Protein</span>
+                                            </div>
+                                            <span class="fw-medium">42g</span>
+                                        </div>
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  p-3 rounded-4">
+                                            <div>
+                                                <span class=" bg-warning bg-opacity-25 me-2  rounded-3  py-2 px-1 "><i
+                                                        class="fa-wheat-awn text-warning fa-solid"></i></span>
+                                                <span class="text-gray-700">Carbohydrates</span>
+                                            </div>
+                                            <span class="fw-medium"> 58g</span>
+                                        </div>
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  p-3 rounded-4">
+                                            <div>
+                                                <span class="bg-danger bg-opacity-25 rounded-3 me-2    py-2 px-1 "><i
+                                                        class="fa-droplet text-danger fa-solid"></i></span>
+                                                <span class="text-gray-700">Fat</span>
+                                            </div>
+                                            <span class="fw-medium"> 28g</span>
+                                        </div>
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  p-3 rounded-4">
+                                            <div>
+                                                <span class=" rounded-3 me-2 bg-success bg-opacity-25   py-2 px-1 "><i
+                                                        class="fa-seedling text-success fa-solid"></i></span>
+                                                <span class="text-gray-700">Fiber</span>
+                                            </div>
+                                            <span class="fw-medium"> 6g</span>
+                                        </div>
+                                        <div
+                                            class="d-flex bg-body-tertiary justify-content-between  my-3  p-3 rounded-4">
+                                            <div>
+                                                <span class=" rounded-3 me-2  bg-pink-light  py-2 px-1 "><i
+                                                        class="fa-cube text-pink fa-solid"></i></span>
+                                                <span class="text-gray-700">Sodium</span>
+                                            </div>
+                                            <span class="fw-medium"> 920mg</span>
+                                        </div>
+                                    </div>
+
+
+
+                                </div>
+                                
+                                <div class="tab-pane fade" id="pills-chef" role="tabpanel"
+                                    aria-labelledby="pills-chef-tab" tabindex="0">
+                                    <div id="tips">
+                                        <div
+                                            class=" bg-color   my-3  my-3 p-3 rounded-4 border-warning  border-start border-5 ">
+                                            <div>
+                                                <span class="rounded-circle me-2 bg-amber-600  fs-5  "><i
+                                                        class="fa-check text-white-50  fa-solid"></i></span>
+                                                <p class="text-muted d-inline">Make bolognese sauce a day ahead for
+                                                    better flavor
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class=" bg-color   my-3  my-3 p-3 rounded-4 border-warning  border-start border-5 ">
+                                            <div>
+                                                <span class="rounded-circle me-2 bg-amber-600  fs-5  "><i
+                                                        class="fa-check text-white-50  fa-solid"></i></span>
+                                                <p class="text-muted d-inline">Don't skip the resting time after baking
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class=" bg-color   my-3  my-3 p-3 rounded-4 border-warning  border-start border-5 ">
+                                            <div>
+                                                <span class="rounded-circle me-2 bg-amber-600  fs-5  "><i
+                                                        class="fa-check text-white-50  fa-solid"></i></span>
+                                                <p class="text-muted d-inline">Use fresh pasta sheets for best texture
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class=" bg-color   my-3  my-3 p-3 rounded-4 border-warning  border-start border-5 ">
+                                            <div>
+                                                <span class="rounded-circle me-2 bg-amber-600  fs-5  "><i
+                                                        class="fa-check text-white-50  fa-solid"></i></span>
+                                                <p class="text-muted d-inline">Freeze leftovers in individual portions
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pb-3">
+                        <button onclick="generateIndex()" class="btn btn-danger try-btn rounded-3 border-0  "><i
+                                class="fa-rotate fa-solid text-white me-2"></i>Try Another
+                            Recipe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
